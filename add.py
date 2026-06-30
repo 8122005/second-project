@@ -1,7 +1,7 @@
 
 
-
-a=2
-
-b=18
-print(a*b)
+public class Hello{
+    public static void main(String[] args){
+        System.out.println("Hello DevOps");
+    }
+}
